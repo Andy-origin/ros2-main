@@ -32,6 +32,3 @@
     
     此处只是示例：如果更多模组，按照此格式加就可以了
 
-注：
-   如果是SDK4.28 版本，请在 inuros2/CMakeLIsts.txt 打开  _GE428_ 宏定义
-   如果是SDK4.30 版本，请在 inuros2/CMakeLIsts.txt 打开  _GE430_ 宏定义
